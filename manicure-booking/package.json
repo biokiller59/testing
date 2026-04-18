@@ -1,0 +1,27 @@
+{
+  "name": "manicure-booking",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "npx npm-check-updates",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:updates": "npx npm-check-updates",
+    "update:deps": "npx npm-check-updates -u && npm install"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "date-fns": "^3.3.1",
+    "lucide-react": "^0.344.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.4",
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.35",
+    "autoprefixer": "^10.4.17"
+  }
+}
